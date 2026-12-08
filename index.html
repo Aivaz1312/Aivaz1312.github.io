@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Айваз Хамитов — Специалист по информационной безопасности</title>
+<style>
+  :root {
+    --bg:#0d1117; --panel:#161d2b; --panel2:#1b2333; --border:#263043;
+    --text:#e6edf3; --muted:#98a6b8; --accent:#58a6ff; --accent2:#7ee787;
+    --high:#f85149; --med:#d29922; --low:#58a6ff; --info:#8b949e;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:'PT Sans','Segoe UI',system-ui,-apple-system,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .wrap { max-width:880px; margin:0 auto; padding:0 24px; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+
+  /* HERO */
+  .hero { border-bottom:1px solid var(--border); padding:56px 0 36px; }
+  .kicker { color:var(--accent); text-transform:uppercase; letter-spacing:.12em;
+             font-size:12px; font-weight:700; margin:0 0 10px; }
+  .hero h1 { font-size:38px; margin:0 0 12px; letter-spacing:-.01em; }
+  .hero .profile { color:var(--muted); max-width:640px; margin:0 0 22px; font-size:16px; }
+  .btns { display:flex; flex-wrap:wrap; gap:10px; }
+  .btn {
+    display:inline-block; padding:9px 18px; border-radius:8px; font-weight:700; font-size:14px;
+    border:1px solid var(--border); background:var(--panel); color:var(--text);
+    transition:border-color .15s, background .15s;
+  }
+  .btn:hover { border-color:var(--accent); text-decoration:none; }
+  .btn.primary { background:#1f6feb; border-color:#1f6feb; color:#fff; }
+  .btn.primary:hover { background:#2f81f7; }
+
+  /* SECTIONS */
+  section { padding:34px 0; border-bottom:1px solid var(--border); }
+  section:last-of-type { border-bottom:none; }
+  h2 { font-size:22px; margin:0 0 16px; }
+  h2 .dot { color:var(--accent2); }
+
+  /* CHIPS */
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chip {
+    background:var(--panel2); border:1px solid var(--border); color:#c9d6e8;
+    padding:5px 12px; border-radius:999px; font-size:13px; font-weight:600;
+  }
+
+  /* CASES */
+  .lead { color:var(--muted); margin:-6px 0 18px; }
+  .case {
+    background:var(--panel); border:1px solid var(--border); border-radius:12px;
+    padding:20px 22px; margin-bottom:18px;
+  }
+  .case h3 { margin:0 0 4px; font-size:18px; }
+  .case .meta { color:var(--muted); font-size:13px; margin:0 0 10px; }
+  .badges { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
+  .badge {
+    font-size:12px; font-weight:700; padding:3px 10px; border-radius:6px;
+    background:var(--panel2); border:1px solid var(--border); color:#c9d6e8;
+  }
+  .badge.high { color:#ffb1a8; border-color:rgba(248,81,73,.4); }
+  .badge.ok   { color:#9ff0b0; border-color:rgba(126,231,135,.35); }
+  .case p { margin:0 0 10px; font-size:14.5px; }
+  .case .stack {
+    margin:12px 0 0; padding-top:10px; border-top:1px dashed var(--border);
+    color:var(--muted); font-size:13px;
+  }
+
+  /* CTF + CONTACTS */
+  .card {
+    background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:20px 22px;
+  }
+  .contact-row { display:flex; flex-wrap:wrap; gap:10px; }
+
+  footer {
+    border-top:1px solid var(--border); padding:22px 0 40px; color:var(--muted); font-size:13px;
+    text-align:center;
+  }
+  @media (max-width:640px) {
+    .hero h1 { font-size:28px; }
+    .btn { flex:1 1 auto; text-align:center; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Информационная безопасность · Pentest &amp; Compliance</p>
+    <h1>Айваз Хамитов</h1>
+    <p class="profile">Специалист по ИБ: наступательный пентест веб-приложений, аудит по требованиям ФСТЭК, развертывание и администрирование СЗИ, комплаенс-процессы КИИ и ПДн.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://github.com/Aivaz1312" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://hackerlab.pro/users/Malyuta" target="_blank" rel="noopener">HackerLab / CTF</a>
+      <a class="btn" href="mailto:Aivaz1488@yandex.ru">Написать мне</a>
+    </div>
+  </div>
+</header>
+
+<section id="stack">
+  <div class="wrap">
+    <h2>Стек и навыки <span class="dot">·</span></h2>
+    <div class="chips">
+        <span class="chip">nmap</span>
+        <span class="chip">ffuf</span>
+        <span class="chip">curl</span>
+        <span class="chip">Nikto</span>
+        <span class="chip">tcpdump / Wireshark</span>
+        <span class="chip">Python</span>
+        <span class="chip">Bash</span>
+        <span class="chip">PowerShell</span>
+        <span class="chip">Docker</span>
+        <span class="chip">Git</span>
+        <span class="chip">MinIO S3 API</span>
+        <span class="chip">Secret Net Studio</span>
+        <span class="chip">Windows Server</span>
+        <span class="chip">VirtualBox</span>
+        <span class="chip">ФСТЭК №21 (ИАФ/УПД)</span>
+        <span class="chip">187-ФЗ (КИИ)</span>
+        <span class="chip">152-ФЗ (ПДн)</span>
+        <span class="chip">MEDOED</span>
+    </div>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="wrap">
+    <h2>Кейсы <span class="dot">·</span></h2>
+    <p class="lead">Реальные авторизованные аудиты и учебные итоговые проекты — с полным циклом: разведка, эксплуатация, документирование.</p>
+    <article class="case">
+      <h3>Пентест B2B AI SaaS — авторизованный blackbox</h3>
+      <p class="meta">ноябрь 2026 · полный динамический анализ веб-сервиса и сервера</p>
+      <div class="badges">
+          <span class="badge ">2 High</span>
+          <span class="badge ">4 Medium</span>
+          <span class="badge ">2 Low</span>
+          <span class="badge ">4 Info</span>
+          <span class="badge ">12 находок подтверждено</span>
+      </div>
+      <p>Полный динамический анализ веб-приложения и сервера B2B AI SaaS в жёстких правилах: без DoS, без реальных платежей, без деструктивных действий с данными клиентов, rate limit ≤ 200 req/s.</p>
+      <p>Ключевая находка — SSRF в image-proxy, который превратил внешний прокси в точку входа во внутреннюю сеть: 386 маршрутов внутреннего Email Agent API, панель 3X-UI, каталог MinIO (222 объекта в бакете) и внутренний dev-сервер с персональными данными и транскриптами звонков.</p>
+      <p>Среди прочего: неавторизованный доступ к MinIO через внутреннюю статику, открытый S3 API с анонимным ListObjects/GetObject из интернета, раскрытие deploy-скриптов и webhook с возможностью перезапуска сервисов, обход trial-баланса через одноразовую почту. Негативные результаты (IDOR, CSRF, path traversal, prompt injection) — честно задокументированы как неподтверждённые.</p>
+      <p>Все доказательства зафиксированы в notes/, evidence/, loot/ с контрольными суммами MANIFEST.sha256; PoC-скрипты содержат негативные контроли; отчёт v1.8 — с рекомендациями по устранению.</p>
+      <p class="stack">Стек: nmap, ffuf, curl, Python, Bash, MinIO S3 API, git-разведка</p>
+    </article>
+    <article class="case">
+      <h3>Аудит «Защищённый контур» — комплаенс + эксплуатация</h3>
+      <p class="meta">июнь 2026 · анализ защищённости корпоративного приложения</p>
+      <div class="badges">
+          <span class="badge ">ФСТЭК №21 · ИАФ/УПД</span>
+          <span class="badge ">Вывод: низкий уровень защищённости</span>
+      </div>
+      <p>Аудит корпоративного приложения для персональных данных и коммерческой тайны по приказу ФСТЭК №21: проверка 17+ пунктов ИАФ и УПД — от парольной политики и защиты от брутфорса до разграничения ролей и жизненного цикла учётных записей.</p>
+      <p>Эксплуатационная часть: подтвердил перехват пароля снифингом (tcpdump + Wireshark) из-за HTTP вместо HTTPS, через Nikto выявил отсутствие заголовков безопасности и реализовал stored XSS через загрузку вредоносного файла в «Документы КТ» (MIME-sniffing) с кражей cookie.</p>
+      <p>Итог: отчёт с оценкой «низкий уровень защищённости» и конкретными мерами устранения по каждому несоответствию.</p>
+      <p class="stack">Стек: nmap, curl, Nikto, tcpdump, Wireshark, VirtualBox</p>
+    </article>
+    <article class="case">
+      <h3>Администрирование СЗИ: контур защиты на Secret Net Studio</h3>
+      <p class="meta">сентябрь 2026 · проектирование и развертывание защиты сети</p>
+      <div class="badges">
+          <span class="badge ">Функциональный контроль пройден</span>
+          <span class="badge ">Централизованные политики</span>
+      </div>
+      <p>Спроектировал защиту корпоративной сети: выделил критические узлы (периметр, серверный сегмент, рабочие места) и обосновал размещение МЭ, WAF, антивирусов и Secret Net Studio для каждого сегмента.</p>
+      <p>Разработал регламент использования СЗИ: область применения, роли и обязанности, правила работы с устройствами, процедуры реагирования на инциденты.</p>
+      <p>Развернул сервер безопасности на Windows Server и клиент на Windows 10 в единой системе управления, задал централизованные запреты на типы подключаемых устройств и провёл аудит подчинённого хоста — политики применяются централизованно, функциональный контроль пройден.</p>
+      <p class="stack">Стек: Secret Net Studio, Windows Server, Windows 10, МЭ, WAF, антивирус</p>
+    </article>
+    <article class="case">
+      <h3>КИИ и ПДн с автоматизацией — итоговый проект на MEDOED</h3>
+      <p class="meta">комлаенс · категорирование, защита ПДн, оценка мер</p>
+      <div class="badges">
+          <span class="badge ">3 комплекта документов</span>
+          <span class="badge ">Сквозной аудит ОКИИ + ИСПДн</span>
+      </div>
+      <p>Провёл категорирование КИИ и организацию обработки защиты персональных данных в системе MEDOED, включая сквозной аудит объекта, который одновременно является ОКИИ и ИСПДн.</p>
+      <p>Прошёл три связанных процесса — организация обработки ПДн (две ИСПДн, организационно-распорядительная документация), категорирование КИИ (комплект для отправки во ФСТЭК) и оценка реализации мер по уровню защищённости — с согласованным составом ИТ и СЗИ между процессами.</p>
+      <p>Итог: три корректных комплекта документов, все показатели оценки (включая невыполняемые) получили обоснование, противоречивых сведений между процессами нет.</p>
+      <p class="stack">Стек: MEDOED, 187-ФЗ, 152-ФЗ, приказы ФСТЭК, орг-документация</p>
+    </article>
+  </div>
+</section>
+
+<section id="ctf">
+  <div class="wrap">
+    <h2>CTF <span class="dot">·</span></h2>
+    <div class="case">
+      <h3>CTF · HackerLab</h3>
+      <p>Решаю задачи на платформе hackerlab.pro/users/Malyuta — категории Web, OSINT и другие. Соревновательная практика закрепляет навыки эксплуатации, разведки и разбора уязвимостей.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="wrap">
+    <h2>Контакты <span class="dot">·</span></h2>
+    <div class="card">
+      <div class="contact-row">
+        <a class="btn" href="mailto:Aivaz1488@yandex.ru">Aivaz1488@yandex.ru</a>
+        <a class="btn" href="https://github.com/Aivaz1312" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://hackerlab.pro/users/Malyuta" target="_blank" rel="noopener">HackerLab / CTF</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Айваз Хамитов · Информационная безопасность · 2026</div>
+</footer>
+
+</body>
+</html>
