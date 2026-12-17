@@ -40,7 +40,6 @@
   section { padding:34px 0; border-bottom:1px solid var(--border); }
   section:last-of-type { border-bottom:none; }
   h2 { font-size:22px; margin:0 0 16px; }
-  h2 .dot { color:var(--accent2); }
 
   /* CHIPS */
   .chips { display:flex; flex-wrap:wrap; gap:8px; }
@@ -103,7 +102,7 @@
 
 <section id="stack">
   <div class="wrap">
-    <h2>Стек и навыки <span class="dot">·</span></h2>
+    <h2>Стек и навыки</h2>
     <div class="chips">
         <span class="chip">nmap</span>
         <span class="chip">ffuf</span>
@@ -127,19 +126,33 @@
   </div>
 </section>
 
+<section id="experience">
+  <div class="wrap">
+    <h2>Опыт</h2>
+    <div class="case">
+      <h3>PointPulse — практикант направления «Информационная безопасность»</h3>
+      <p class="meta">октябрь 2026 — настоящее время</p>
+      <div class="badges">
+          <span class="badge">Пентест веб-приложений</span>
+      </div>
+      <p>Проведение пентестов веб-приложений в составе команды: разведка, динамический анализ, эксплуатация уязвимостей, документирование находок и подготовка рекомендаций по устранению.</p>
+    </div>
+  </div>
+</section>
+
 <section id="cases">
   <div class="wrap">
-    <h2>Кейсы <span class="dot">·</span></h2>
+    <h2>Кейсы</h2>
     <p class="lead">Реальные авторизованные аудиты и учебные итоговые проекты — с полным циклом: разведка, эксплуатация, документирование.</p>
     <article class="case">
       <h3>Пентест B2B AI SaaS — авторизованный blackbox</h3>
       <p class="meta">ноябрь 2026 · полный динамический анализ веб-сервиса и сервера</p>
       <div class="badges">
-          <span class="badge ">2 High</span>
-          <span class="badge ">4 Medium</span>
-          <span class="badge ">2 Low</span>
-          <span class="badge ">4 Info</span>
-          <span class="badge ">12 находок подтверждено</span>
+          <span class="badge">2 High</span>
+          <span class="badge">4 Medium</span>
+          <span class="badge">2 Low</span>
+          <span class="badge">4 Info</span>
+          <span class="badge">12 находок подтверждено</span>
       </div>
       <p>Полный динамический анализ веб-приложения и сервера B2B AI SaaS в жёстких правилах: без DoS, без реальных платежей, без деструктивных действий с данными клиентов, rate limit ≤ 200 req/s.</p>
       <p>Ключевая находка — SSRF в image-proxy, который превратил внешний прокси в точку входа во внутреннюю сеть: 386 маршрутов внутреннего Email Agent API, панель 3X-UI, каталог MinIO (222 объекта в бакете) и внутренний dev-сервер с персональными данными и транскриптами звонков.</p>
@@ -151,8 +164,8 @@
       <h3>Аудит «Защищённый контур» — комплаенс + эксплуатация</h3>
       <p class="meta">июнь 2026 · анализ защищённости корпоративного приложения</p>
       <div class="badges">
-          <span class="badge ">ФСТЭК №21 · ИАФ/УПД</span>
-          <span class="badge ">Вывод: низкий уровень защищённости</span>
+          <span class="badge">ФСТЭК №21 · ИАФ/УПД</span>
+          <span class="badge">Вывод: низкий уровень защищённости</span>
       </div>
       <p>Аудит корпоративного приложения для персональных данных и коммерческой тайны по приказу ФСТЭК №21: проверка 17+ пунктов ИАФ и УПД — от парольной политики и защиты от брутфорса до разграничения ролей и жизненного цикла учётных записей.</p>
       <p>Эксплуатационная часть: подтвердил перехват пароля снифингом (tcpdump + Wireshark) из-за HTTP вместо HTTPS, через Nikto выявил отсутствие заголовков безопасности и реализовал stored XSS через загрузку вредоносного файла в «Документы КТ» (MIME-sniffing) с кражей cookie.</p>
@@ -163,8 +176,8 @@
       <h3>Администрирование СЗИ: контур защиты на Secret Net Studio</h3>
       <p class="meta">сентябрь 2026 · проектирование и развертывание защиты сети</p>
       <div class="badges">
-          <span class="badge ">Функциональный контроль пройден</span>
-          <span class="badge ">Централизованные политики</span>
+          <span class="badge">Функциональный контроль пройден</span>
+          <span class="badge">Централизованные политики</span>
       </div>
       <p>Спроектировал защиту корпоративной сети: выделил критические узлы (периметр, серверный сегмент, рабочие места) и обосновал размещение МЭ, WAF, антивирусов и Secret Net Studio для каждого сегмента.</p>
       <p>Разработал регламент использования СЗИ: область применения, роли и обязанности, правила работы с устройствами, процедуры реагирования на инциденты.</p>
@@ -175,8 +188,8 @@
       <h3>КИИ и ПДн с автоматизацией — итоговый проект на MEDOED</h3>
       <p class="meta">комлаенс · категорирование, защита ПДн, оценка мер</p>
       <div class="badges">
-          <span class="badge ">3 комплекта документов</span>
-          <span class="badge ">Сквозной аудит ОКИИ + ИСПДн</span>
+          <span class="badge">3 комплекта документов</span>
+          <span class="badge">Сквозной аудит ОКИИ + ИСПДн</span>
       </div>
       <p>Провёл категорирование КИИ и организацию обработки защиты персональных данных в системе MEDOED, включая сквозной аудит объекта, который одновременно является ОКИИ и ИСПДн.</p>
       <p>Прошёл три связанных процесса — организация обработки ПДн (две ИСПДн, организационно-распорядительная документация), категорирование КИИ (комплект для отправки во ФСТЭК) и оценка реализации мер по уровню защищённости — с согласованным составом ИТ и СЗИ между процессами.</p>
@@ -188,7 +201,7 @@
 
 <section id="ctf">
   <div class="wrap">
-    <h2>CTF <span class="dot">·</span></h2>
+    <h2>CTF</h2>
     <div class="case">
       <h3>CTF · HackerLab</h3>
       <p>Решаю задачи на платформе hackerlab.pro/users/Malyuta — категории Web, OSINT и другие. Соревновательная практика закрепляет навыки эксплуатации, разведки и разбора уязвимостей.</p>
@@ -196,9 +209,25 @@
   </div>
 </section>
 
+<section id="certificates">
+  <div class="wrap">
+    <h2>Сертификаты</h2>
+    <div class="case">
+      <h3>Agentic Coding. Уровень L1 — Сбербанк</h3>
+      <p class="meta">декабрь 2026 · сертификат № 202600047</p>
+      <div class="badges">
+          <span class="badge">AI Disrupt PDLC</span>
+          <span class="badge">GigaCode</span>
+      </div>
+      <p>Сертификация по методологии AI Disrupt PDLC: разработка с использованием AI-агентов. Результат подтверждён проверкой знаний и практическим заданием в GigaCode.</p>
+      <p class="cert-body"><a class="btn" href="certificates/agentic-coding-L1.pdf" target="_blank" rel="noopener">Смотреть сертификат (PDF)</a></p>
+    </div>
+  </div>
+</section>
+
 <section id="contacts">
   <div class="wrap">
-    <h2>Контакты <span class="dot">·</span></h2>
+    <h2>Контакты</h2>
     <div class="card">
       <div class="contact-row">
         <a class="btn" href="mailto:Aivaz1488@yandex.ru">Aivaz1488@yandex.ru</a>
